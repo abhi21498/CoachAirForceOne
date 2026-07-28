@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+*.tmp
+*.temp
+*.sqlite
+*.sqlite3
+
+# Test artifacts
+test_output/
+test_*.log
+
+# Build artifacts
+.next/
+dist/
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Data files
+data/
+*.csv
+*.jsonl
+
+# Draw.io source files (PNG exports are committed)
+docs/architecture/*.drawio
+docs/architecture/lld/*.md
+
+# Jupyter notebooks
+*.ipynb_checkpoints/
+
+# Secrets (never commit)
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Mypy
+.mypy_cache/
+*.pyi

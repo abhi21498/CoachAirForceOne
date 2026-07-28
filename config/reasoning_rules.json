@@ -1,0 +1,135 @@
+{
+  "symbolic": [
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    },
+    {
+      "name": "test_rule",
+      "conditions": [
+        {
+          "type": "always_true"
+        }
+      ],
+      "conclusion": "Test conclusion",
+      "weight": 0.9
+    }
+  ],
+  "probabilistic": {}
+}

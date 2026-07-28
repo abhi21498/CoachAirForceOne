@@ -1,0 +1,3 @@
+"""
+Research Harness package.
+"""
